@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edukasi Otomotif</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Segoe UI, sans-serif;
+background:#0f172a;
+color:#e5e7eb;
+}
+
+/* HEADER */
+
+header{
+background:url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") center/cover no-repeat;
+text-align:center;
+padding:90px 20px;
+position:relative;
+overflow:hidden;
+}
+
+header::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+}
+
+header h1,
+header p{
+position:relative;
+z-index:2;
+}
+
+header h1{
+font-size:38px;
+margin:0;
+}
+
+header p{
+margin-top:10px;
+font-size:16px;
+}
+
+/* MOBIL BERGERAK */
+
+.mobil-jalan{
+position:absolute;
+bottom:15px;
+font-size:40px;
+animation:jalan 8s linear infinite;
+z-index:2;
+}
+
+@keyframes jalan{
+0%{
+right:-60px;
+}
+100%{
+right:100%;
+}
+}
+
+/* NAV */
+
+nav{
+background:#111827;
+border-bottom:1px solid #374151;
+}
+
+nav ul{
+margin:0;
+padding:0;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+list-style:none;
+}
+
+nav a{
+display:block;
+padding:15px 22px;
+text-decoration:none;
+color:#e5e7eb;
+font-weight:500;
+position:relative;
+}
+
+nav a::after{
+content:'';
+position:absolute;
+left:0;
+bottom:0;
+width:0%;
+height:2px;
+background:#3b82f6;
+transition:0.3s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+/* CONTENT */
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+}
+
+.judul{
+text-align:center;
+margin-bottom:40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+/* CARD */
+
+.card{
+background:#1f2937;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 4px 12px rgba(0,0,0,0.5);
+transition:0.3s;
+}
+
+.card img{
+width:100%;
+height:160px;
+object-fit:cover;
+}
+
+.card-content{
+padding:20px;
+border-top:4px solid #3b82f6;
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 10px 25px rgba(0,0,0,0.8);
+}
+
+.card h3{
+color:#60a5fa;
+margin-top:0;
+}
+
+/* GALERI */
+
+.galeri{
+margin-top:60px;
+}
+
+.galeri-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:15px;
+}
+
+.galeri-grid img{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:8px;
+transition:0.3s;
+}
+
+.galeri-grid img:hover{
+transform:scale(1.07);
+}
+
+/* FOOTER */
+
+footer{
+background:#020617;
+color:#9ca3af;
+text-align:center;
+padding:35px 20px;
+margin-top:40px;
+border-top:1px solid #374151;
+}
+
+footer h3{
+color:white;
+}
+
+footer p{
+margin:4px;
+font-size:14px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:600px){
+
+header{
+padding:60px 15px;
+}
+
+header h1{
+font-size:26px;
+}
+
+nav a{
+padding:12px;
+font-size:14px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1>🚗 Website Edukasi Otomotif</h1>
+<p>Pengenalan teknologi kendaraan untuk pelajar</p>
+
+<div class="mobil-jalan">🚗</div>
+
+</header>
+
+<nav>
+
+<ul>
+<li><a href="#">Beranda</a></li>
+<li><a href="#">Jenis Kendaraan</a></li>
+<li><a href="#">Teknologi Mesin</a></li>
+<li><a href="#">Perawatan</a></li>
+<li><a href="#">Tentang</a></li>
+</ul>
+
+</nav>
+
+<div class="container">
+
+<div class="judul">
+<h2>Materi Dasar Otomotif</h2>
+<p>Belajar komponen kendaraan dengan mudah</p>
+</div>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc">
+<div class="card-content">
+<h3>Mesin Kendaraan</h3>
+<p>Mesin menghasilkan tenaga yang membuat kendaraan bisa bergerak.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537">
+<div class="card-content">
+<h3>Sistem Pengereman</h3>
+<p>Rem berfungsi memperlambat dan menghentikan kendaraan.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2">
+<div class="card-content">
+<h3>Perawatan Kendaraan</h3>
+<p>Perawatan rutin menjaga kendaraan tetap aman dan awet.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7">
+<div class="card-content">
+<h3>Teknologi Kendaraan</h3>
+<p>Teknologi seperti ABS membantu meningkatkan keselamatan.</p>
+</div>
+</div>
+
+</div>
+
+
+<div class="galeri">
+
+<div class="judul">
+<h2>Galeri Otomotif</h2>
+<p>Contoh kendaraan modern</p>
+</div>
+
+<div class="galeri-grid">
+
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70">
+<img src="https://images.unsplash.com/photo-1542362567-b07e54358753">
+<img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c">
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3>Kelompok GitHub</h3>
+
+<p>1. Ramadani</p>
+<p>2. Alif Hilman</p>
+<p>3. Fandira Alif Maulana</p>
+<p>4. Finsa Ananda</p>
+<p>5. Ibnu Halim Lase</p>
+<p>6. Rasya Anggara Wijaya</p>
+
+</footer>
+
+</body>
+</html>
